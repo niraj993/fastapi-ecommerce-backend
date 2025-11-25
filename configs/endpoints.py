@@ -1,0 +1,6 @@
+AUTH_ENDPOINT = "auth"
+LOGIN_ENDPOINT = "/login"
+REGISTER_ENDPOINT = "/register"
+HOME_ENDPOINT = "/"
+HELTH_CHECK_ENDPOINT = "/health"
+LOGIN_URL_FOR_WELCOME_EMAIL = "https://noskysense.com/login"

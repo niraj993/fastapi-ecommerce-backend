@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Welcome to Nosky Sense</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7fb;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #ffffff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .header {
+            background: linear-gradient(90deg, #4e73df, #1cc7d0);
+            padding: 30px;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        .content {
+            padding: 30px;
+            color: #2e2e2e;
+        }
+
+        .content h2 {
+            margin-top: 0;
+            color: #4e73df;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #4e73df;
+            color: white;
+            padding: 12px 22px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 25px;
+        }
+
+        .footer {
+            background: #f4f7fb;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+            color: #6f6f6f;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="email-container">
+    <div class="header">
+        <h1>Welcome to Nosky BackUp Pro 🚀</h1>
+    </div>
+
+    <div class="content">
+        <h2>Hello {{ full_name }},</h2>
+
+        <p>
+            Thank you for signing up with <strong>Nosky BackUp Pro</strong>.
+            We’re excited to have you onboard!
+        </p>
+
+        <p>
+            Your account has been successfully created. You can now log in,
+            explore insights, and use our smart automation features.
+        </p>
+
+        <p>
+            Click the button below to get started:
+        </p>
+
+        <a href="{{ login_url }}" class="cta-button">Login Now</a>
+
+        <p style="margin-top: 30px;">
+            If you have any questions, feel free to contact our support team.
+        </p>
+
+        <p>Cheers,<br>
+        <strong>The Nosky BackUp Pro Team</strong></p>
+    </div>
+
+    <div class="footer">
+        &copy; {{ current_year }} Nosky BackUp Pro. All rights reserved.<br>
+        This is an automated email. Please do not reply.
+    </div>
+</div>
+
+</body>
+</html>
